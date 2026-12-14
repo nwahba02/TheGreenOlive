@@ -255,42 +255,36 @@ const HomePage = ({ setActiveMenuType }: { setActiveMenuType: (t: MenuType) => v
         </div>
       </section>
 
-      {/* Fall Drinks Promo */}
+      {/* Winter Drinks Promo */}
       <section className="py-24 bg-[#f5f0e1]/50">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-5xl md:text-7xl font-bold uppercase tracking-tighter text-[#2a2a2a] leading-none mb-6">
-              New Fall&nbsp;&nbsp;Drinks.
+              New Winter&nbsp;&nbsp;Drinks.
             </h2>
             <div className="w-16 h-1 bg-[#d9a74a] rounded-full mb-8 mx-auto"></div>
             <p className="text-stone-600 text-lg font-light leading-relaxed">
-              Fall flavors have arrived at the bar. Pumpkin spice, rich espresso, and warm cinnamon — crafted to sip the season.
+              The holidays have arrived at the bar. Festive, colorful cocktails crafted to celebrate the season.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+          <div className="flex flex-wrap justify-center gap-10">
             {[
               {
-                src: '/martini.jpg',
-                name: 'Pumpkin Pie Martini',
-                desc: 'Creamy pumpkin pie in a glass, topped with whipped cream and cinnamon.',
-                alt: 'Pumpkin Pie Martini — a new fall cocktail at The Green Olive Bar and Grill',
+                src: '/don%20julio.jpg',
+                name: 'Don Julio Grinch',
+                desc: 'Don Julio tequila, blue curaçao, pineapple juice, lemonade, and orange juice with a green sugar rim.',
+                alt: 'Don Julio Grinch — a new winter cocktail at The Green Olive Bar and Grill',
               },
               {
-                src: '/espresso%20martini.jpg',
-                name: 'Pumpkin Espresso Martini',
-                desc: 'Rich espresso, pumpkin spice, and smooth vodka. Smooth, rich, seasonal.',
-                alt: 'Pumpkin Espresso Martini — a new fall cocktail at The Green Olive Bar and Grill',
-              },
-              {
-                src: '/latte.jpg',
-                name: 'Iced Pumpkin Spice Latte',
-                desc: 'Cool, creamy, and full of fall flavor in every sip.',
-                alt: 'Iced Pumpkin Spice Latte — a new fall drink at The Green Olive Bar and Grill',
+                src: '/gingerberry.jpg',
+                name: 'Gingerberry Cocktail',
+                desc: 'Bacardi rum, cranberry juice, and ginger ale, garnished with fresh cranberries and lime.',
+                alt: 'Gingerberry Cocktail — a new winter cocktail at The Green Olive Bar and Grill',
               },
             ].map(drink => (
-              <div key={drink.name} className="group">
-                <div className="relative aspect-[2/3] rounded-[32px] overflow-hidden bg-white shadow-xl ring-1 ring-black/5 group-hover:ring-[#d9a74a]/50 transition-all">
+              <div key={drink.name} className="group w-full sm:w-[calc(50%-1.25rem)] max-w-md">
+                <div className="relative aspect-[11/12] rounded-[32px] overflow-hidden bg-white shadow-xl ring-1 ring-black/5 group-hover:ring-[#d9a74a]/50 transition-all">
                   <img
                     src={drink.src}
                     alt={drink.alt}
